@@ -1,7 +1,7 @@
-package com.mercedes_benz.alice.service;
+package com.luv2code.service;
 
-import com.mercedes_benz.alice.utils.DPopUtil;
-import com.mercedes_benz.alice.utils.JWKUtil;
+import com.luv2code.utils.DPopUtil;
+import com.luv2code.utils.JWKUtil;
 import com.nimbusds.jose.JOSEException;
 import com.nimbusds.oauth2.sdk.*;
 import com.nimbusds.oauth2.sdk.auth.ClientAuthentication;

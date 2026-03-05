@@ -1,7 +1,7 @@
-package com.mercedes_benz.alice.controller;
+package com.luv2code.controller;
 
-import com.mercedes_benz.alice.dto.ListResponseDto;
-import com.mercedes_benz.alice.service.AliceUserService;
+import com.luv2code.dto.ListResponseDto;
+import com.luv2code.service.AliceUserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.media.Schema;

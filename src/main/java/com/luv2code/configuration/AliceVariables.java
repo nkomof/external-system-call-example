@@ -1,4 +1,4 @@
-package com.mercedes_benz.alice.configuration;
+package com.luv2code.configuration;
 
 import lombok.Getter;
 import lombok.Setter;

@@ -1,4 +1,4 @@
-package com.mercedes_benz.alice;
+package com.luv2code;
 
 import org.springframework.boot.builder.SpringApplicationBuilder;
 import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;

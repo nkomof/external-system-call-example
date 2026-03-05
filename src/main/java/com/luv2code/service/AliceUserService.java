@@ -1,8 +1,8 @@
-package com.mercedes_benz.alice.service;
+package com.luv2code.service;
 
-import com.mercedes_benz.alice.configuration.BeansConfiguration;
-import com.mercedes_benz.alice.dto.ListResponseDto;
-import com.mercedes_benz.alice.exceptions.ResourceNotFoundException;
+import com.luv2code.configuration.BeansConfiguration;
+import com.luv2code.dto.ListResponseDto;
+import com.luv2code.exceptions.ResourceNotFoundException;
 import com.nimbusds.oauth2.sdk.*;
 import com.nimbusds.oauth2.sdk.token.BearerAccessToken;
 import lombok.RequiredArgsConstructor;

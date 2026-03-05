@@ -1,4 +1,4 @@
-package com.mercedes_benz.alice.exceptions;
+package com.luv2code.exceptions;
 
 import lombok.NoArgsConstructor;
 

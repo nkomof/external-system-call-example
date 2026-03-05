@@ -1,4 +1,4 @@
-package com.mercedes_benz.alice.utils;
+package com.luv2code.utils;
 
 import org.springframework.stereotype.Component;
 
